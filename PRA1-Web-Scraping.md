@@ -6,7 +6,7 @@ Esta práctica se desarrolla como parte de la asignatura de Tipología y Ciclo d
 *********************  
 # Miembros del Equipo  
 *********************  
-En esta practica han participado a partes iguales:
-Isabel González Valle
-Cristina Merino Garcçia de la Reina
+En esta practica han participado a partes iguales:  
+Isabel González Valle  
+Cristina Merino Garcçia de la Reina  
 
